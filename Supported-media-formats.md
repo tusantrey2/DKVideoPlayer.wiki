@@ -1,5 +1,5 @@
 # MediaPlayer
-[official documentation](https://developer.android.google.cn/guide/topics/media/media-formats?hl=zh_cn)
+[official documentation](https://developer.android.google.cn/guide/topics/media/media-formats?hl=en_US)
 # ExoPlayer
 [official documentation](https://exoplayer.dev/supported-formats.html)
 # IjkPlayer
