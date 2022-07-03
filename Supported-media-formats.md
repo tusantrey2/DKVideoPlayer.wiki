@@ -9,8 +9,8 @@
 |  rtsp | support  |
 |  rtmp | support  |
 |  ffconcat | support  |
-|  file（local video） | support  |
-|  android.resource（raw） | support  |
+|  file (local video） | support  |
+|  android.resource (raw） | support  |
 |  videos in assets | support  |
 |  mp4 | support  |
 |  m3u8 | support  |
