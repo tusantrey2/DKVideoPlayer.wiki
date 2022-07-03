@@ -135,9 +135,9 @@ mVideoView.setPlayerFactory(ExoMediaPlayerFactory.create());
 //使用MediaPlayer解码
 mVideoView.setPlayerFactory(AndroidMediaPlayerFactory.create());
 ```
-## 高级用法
-参考demo ╰（￣▽￣）╭
-## 混淆
+## Advanced usage
+reference demo ╰（￣▽￣）╭
+## obfuscate
 ```
 -keep class xyz.doikki.videoplayer.** { *; }
 -dontwarn xyz.doikki.videoplayer.**
