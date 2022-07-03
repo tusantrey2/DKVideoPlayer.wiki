@@ -6,9 +6,9 @@
 |  Double tap to play, pause | support  |  support | support  |
 |  Gravity sensing to automatically enter/exit fullscreen and manually enter/exit fullscreen | support  |  support | support  |
 |  Double speed playback | not support  |  support | support  |
-|  视频截图（使用SurfaceView时都不支持，默认用的是TextureView） | 支持  |  支持 | 支持  |
-|  列表小窗全局悬浮播放 | 支持  |  支持 | 支持  |
-|  连续播放一个列表的视频 | 支持  |  支持 | 支持  |
+|  Video screenshots (not supported when using SurfaceView, TextureView is used by default) | 支持  |  支持 | 支持  |
+|  The list widget can be played globally by floating | 支持  |  支持 | 支持  |
+|  Play a list of videos continuously | 支持  |  支持 | 支持  |
 |  广告播放 | 支持  |  支持 | 支持  |
 |  边播边缓存，使用了[ AndroidVideoCache ](https://github.com/danikula/AndroidVideoCache)实现 | 支持  |  支持 | 支持  |
 |  弹幕，使用[ DanmakuFlameMaster ](https://github.com/Bilibili/DanmakuFlameMaster)实现 | 支持  |  支持 | 支持  |
@@ -30,24 +30,24 @@ repositories {
 }
 
 dependencies {
-    # 必选，内部默认使用系统mediaplayer进行解码
+    # Required, the internal system mediaplayer is used for decoding by default
     implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.6'
 
-    # 可选，包含StandardVideoController的实现
+    # Optional, contains an implementation of StandardVideoController
     implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.6'
 
-    # 可选，使用exoplayer进行解码
+    # Optional, use exoplayer for decoding
     implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.6'
 
-    # 可选，使用ijkplayer进行解码
+    # Optional, use ijkplayer for decoding
     implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.6'
     
-    # 可选，如需要缓存或者抖音预加载功能请引入此库
+    # Optional, if you need caching or Douyin preloading function, please import this library
     implementation 'xyz.doikki.android.dkplayer:videocache:3.3.6'
 }
 ```
-或者将library下载并导入项目中使用
-#### 注意：
+or download the library and import it into the project for use
+#### Notice：
 * 3.0.4 and later versions support both androidx and support library。
 * 3.1.2及以后的版本适配了刘海屏。
 * 3.1.3及之后的版本已经将ijkplayer的so库合并到了player-ijk这个库里面了，开发者可通过abiFilters来筛选你需要的so，例如：
