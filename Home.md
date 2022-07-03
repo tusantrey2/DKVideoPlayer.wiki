@@ -1,11 +1,11 @@
-## 特性
-| 功能  | MediaPlayer  | [IjkPlayer](https://github.com/bilibili/ijkplayer)  | [ExoPlayer](https://github.com/google/ExoPlayer)  |
+## characteristic
+| Function  | MediaPlayer  | [IjkPlayer](https://github.com/bilibili/ijkplayer)  | [ExoPlayer](https://github.com/google/ExoPlayer)  |
 | :------------ | :------------ | :------------ | :------------ |
-|  调整显示比例 | 支持  | 支持  |  支持 |
-|  滑动调节播放进度、声音、亮度 | 支持  |  支持 | 支持  |
-|  双击播放、暂停 | 支持  |  支持 | 支持  |
-|  重力感应自动进入/退出全屏以及手动进入/退出全屏 | 支持  |  支持 | 支持  |
-|  倍速播放 | 不支持  |  支持 | 支持  |
+|  Adjust the aspect ratio | support  | support  |  support |
+|  Slide to adjust playback progress, sound, brightness | support  |  support | support  |
+|  Double tap to play, pause | support  |  support | support  |
+|  Gravity sensing to automatically enter/exit fullscreen and manually enter/exit fullscreen | support  |  support | support  |
+|  Double speed playback | not support  |  support | support  |
 |  视频截图（使用SurfaceView时都不支持，默认用的是TextureView） | 支持  |  支持 | 支持  |
 |  列表小窗全局悬浮播放 | 支持  |  支持 | 支持  |
 |  连续播放一个列表的视频 | 支持  |  支持 | 支持  |
@@ -48,7 +48,7 @@ dependencies {
 ```
 或者将library下载并导入项目中使用
 #### 注意：
-* 3.0.4及以后的版本同时支持了androidx和support library。
+* 3.0.4 and later versions support both androidx and support library。
 * 3.1.2及以后的版本适配了刘海屏。
 * 3.1.3及之后的版本已经将ijkplayer的so库合并到了player-ijk这个库里面了，开发者可通过abiFilters来筛选你需要的so，例如：
 ```
